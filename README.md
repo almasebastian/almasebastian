@@ -28,7 +28,8 @@ I'm a research associate at the Centre for Astrophysics and Supercomputing at Sw
 
 - [Evolution of metal absorbers across cosmic time](https://ui.adsabs.harvard.edu/abs/2024MNRAS.530.1829S/abstract) – Studied the evolution of low ionization absorbers, particularly, Mg II, C II and O I using high quality quasar spectra from E-XQR-30
 - [Pipeline for detection of emission lines from MUSE cubes](link) - Developed a pipeline for the detection, classification and flux measurement of galaxies via their Lyman alpha emission from deep quasar fields observed using VLT/MUSE
-- [Connecting host galaxies with absobers in their CGM](link) – Detected and analysed the properties of Lyman alpha emitters especially the ones that are connected to the absorbers using three deep quasar fields
+- [Connecting CGM enrichment with Lyman alpha emitters at 3<z<7](https://scixplorer.org/abs/2026MNRAS.549ag954S/abstract?fromADS=true&ads_compat=1) – Detected and analysed the properties of Lyman alpha emitters especially the ones that are connected to the absorbers using three deep quasar fields
+- [Proximate Lyman alpha emitters around a z~6 quasar as tools for studying quasar fluorescence and lifetime] - Find first observational evidence for quasar fluorescence in a Lyman alpha emitter with extremely large equivalent width and supporting evidences for shorter than expected quasar lifetimes at redshift 6.
 
 ## 📈 Education
 
