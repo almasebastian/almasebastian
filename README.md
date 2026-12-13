@@ -1,10 +1,16 @@
-# 👋 Hi, I'm Alma Maria Sebastian!
+# 👋 Hi, I'm Dr. Alma Maria Sebastian!
 
-I'm a PhD student in **astronomy and astrophysics** passionate about exploring the universe through code, data analysis, and open science. My research focuses on chemical enrichment of the early Universe, high redshift galaxies and quasars and the Epoch of Reionization (EoR) through the techniques of high-redshift quasar spectroscopy and imaging spectroscopy of deep quasar fields. I enjoy collaborating on scientific software, visualizing data, and leveraging the use of statistical toolsfor data interpretation to uncover new insights about the cosmos. I also aim to gain some experience on applying machine learning to large volumes of astronomical data. I am a collaborator of two ESO Large Programs: [E-XQR-30](https://xqr30.inaf.it) and the forthcoming [REQUIEM](https://emastro.github.io/requiem/index.html).
+I'm a research associate at the Centre for Astrophysics and Supercomputing at Swinburne University of Technology, passionate about exploring the universe through code, data analysis, and open science. My current research aims at understanding galaxies in the early Universe using JWST photometric data and I am part of large surveys including [MINERVA](https://minerva.colorado.edu), [UNCOVER](https://jwst-uncover.github.io) and [UNCOVERed](https://jwst-uncover.github.io/uncovered/). I contribute to the testing of a new photometry pipeline called [mophongo](https://github.com/ivolabbe/mophongo) that uses template fitting technique and perform quality checks on the final catalogue products. I lead the photometry catalogue as part of the UNCOVERed survey. With the access to the MINERVA, UNCOVER and UNCOVERed datasets, I involve in studying high-z Little Red Dots and MIRI-only detected sources. My PhD research focused on chemical enrichment of the early Universe, high redshift galaxies and quasars and the Epoch of Reionization (EoR) through the techniques of high-redshift quasar spectroscopy and imaging spectroscopy of deep quasar fields. I enjoy collaborating on scientific software, visualizing data, and leveraging the use of statistical tools for data interpretation to uncover new insights about the cosmos. I also aim to gain some experience on applying machine learning to large volumes of astronomical data. I am a collaborator of two ESO Large Programs: [E-XQR-30](https://xqr30.inaf.it) and the forthcoming [REQUIEM](https://emastro.github.io/requiem/index.html).
 
 ---
 
 ## 🔭 Current Research
+
+- **Topic:** Testing template fitting photometry, generate photometry catalogues with quality checks, SED fitting, MIRI-only detected sources, Little Red Dots
+- **Advisors:** A/Prof. Ivo Labbe
+- **Keywords:** photometry, JWST, mophongo, Little Red Dots, MIRI, NIRCam, SED, dust obscuration
+
+## 🔭 PhD Research
 
 - **Topic:** Probing chemical elements in galaxy halos across cosmic time
 - **Advisors:** Prof. Emma Ryan-Weber and Dr. Rebecca Davies
@@ -13,6 +19,7 @@ I'm a PhD student in **astronomy and astrophysics** passionate about exploring t
 ## 💻 My Toolbox
 
 - Python (NumPy, SciPy, Astropy, Matplotlib, Pandas, Jupyter, Photutils, Emcee, Regions)
+- ssh
 - Data analysis & visualization
 - Astronomical software tools (e.g.,LSDCat, QtCalssify, PyPlatefit, SAOImageds9, QFitsView)
 - Scientific writing (LaTeX, Overleaf)
